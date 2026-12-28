@@ -1,0 +1,1 @@
+# tafsir-al-amthal-al-mukhtasar
